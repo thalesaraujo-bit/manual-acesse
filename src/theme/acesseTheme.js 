@@ -1,0 +1,18 @@
+export const acesseTheme = {
+  colors: {
+    purple: "#8A2BE2",
+    purpleLight: "#B96CFF",
+    purpleXLight: "#E9C9FF",
+    purpleDark: "#1A0A23",
+    purpleDarker: "#120718",
+
+    success: "#3ED27A",
+    successLight: "#B9F3D1",
+
+    white: "#FFFFFF",
+    grayLight: "#F5F5F5",
+    gray: "#BEBEC4",
+    grayDark: "#6A6A6A",
+    blackSoft: "#0D0D0F",
+  }
+};
